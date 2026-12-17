@@ -247,6 +247,7 @@ body{background:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans',sans
 .fx-amb.homo{background:var(--yellow-bg);color:var(--yellow);}.fx-amb.prod{background:var(--green-bg);color:var(--green);}
 .fx-chat{display:flex;flex-direction:column;height:calc(100vh - 230px);min-height:420px;}
 .fx-msgs{flex:1;overflow-y:auto;padding:16px 18px;display:flex;flex-direction:column;gap:10px;}
+.fx-msgs>*{flex-shrink:0;}
 .fx-b{max-width:78%;padding:9px 13px;border-radius:12px;font-size:13px;line-height:1.5;white-space:pre-wrap;word-wrap:break-word;}
 .fx-b.user{align-self:flex-end;background:var(--text);color:white;border-bottom-right-radius:4px;}
 .fx-b.assistant{align-self:flex-start;background:var(--bg);border:1px solid var(--border);border-bottom-left-radius:4px;}
